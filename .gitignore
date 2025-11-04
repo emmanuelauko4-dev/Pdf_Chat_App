@@ -1,0 +1,5 @@
+.env
+venv/
+*.pkl
+*.faiss
+__pycache__/
